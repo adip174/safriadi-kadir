@@ -60,6 +60,7 @@ body {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 button,
@@ -497,7 +498,7 @@ a {
 .portrait-stage {
   position: relative;
   width: 100%;
-  max-width: 440px;
+  max-width: 420px;
   margin-inline: auto;
 }
 
@@ -531,6 +532,7 @@ a {
 
 .portrait-img {
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: center top;

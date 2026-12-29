@@ -43,6 +43,7 @@ export function Hero() {
                 className="portrait-img"
                 width={900}
                 height={1200}
+                fetchPriority="high"
               />
               <div className="portrait-plate">
                 <span>Pinrang, ID</span>
